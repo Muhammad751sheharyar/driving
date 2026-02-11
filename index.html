@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multi Vehicle Transport App</title>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="controls">
+  <input id="from" placeholder="From Address">
+  <input id="to" placeholder="To Address">
+
+  <select id="vehicle">
+    <option value="car">Car</option>
+    <option value="bike">Bike</option>
+    <option value="coaster">20 Seater Coaster</option>
+    <option value="mazda">Mazda</option>
+    <option value="truck">Truck</option>
+    <option value="bigtruck">22 Wheeler Truck</option>
+  </select>
+
+  <button onclick="useMyLocation()">Use My Location</button>
+  <button onclick="getRoute()">Get Route</button>
+</div>
+
+<div id="info">Enter locations and select vehicle</div>
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

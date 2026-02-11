@@ -1,0 +1,33 @@
+body { margin:0; font-family: Arial; background:#eef2f7; }
+    #map { height: 65vh; }
+
+    .controls {
+      padding:15px;
+      background: linear-gradient(90deg,#ff7e5f,#feb47b);
+      color:white;
+    }
+
+    input, select, button {
+      padding:8px;
+      margin:5px;
+      border-radius:6px;
+      border:none;
+      font-size:14px;
+    }
+
+    button {
+      background:#2d3436;
+      color:white;
+      cursor:pointer;
+    }
+
+    button:hover {
+      background:#000;
+    }
+
+    #info {
+      padding:12px;
+      font-weight:bold;
+      background:white;
+      font-size:15px;
+    }
